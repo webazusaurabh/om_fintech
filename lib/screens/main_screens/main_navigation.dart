@@ -31,7 +31,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     const BottomNavigationBarItem(
       icon: Icon(Icons.swap_horiz),
       label: 'Transactions',
-    ),
+     ),
     const BottomNavigationBarItem(
       icon: Icon(Icons.notifications),
       label: 'Notifications',
